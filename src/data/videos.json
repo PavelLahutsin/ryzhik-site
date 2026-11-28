@@ -4,6 +4,25 @@
   "note": "Каталог серий из data/vk/episodes.json: три плейлиста VK, в их порядке. Сборников и шортсов нет. videos:build пересобирает этот файл. Новые серии подтягивает npm run videos:vk.",
   "videos": [
     {
+      "id": "456239286",
+      "title": "Два Мороза ❄️ | Зимняя песенка  | Лисёнок Рыжик — Песенки и мультики для детей",
+      "durationSeconds": 203,
+      "thumbnail": "/thumbs/456239286.webp",
+      "uploadDate": "2026-11-28",
+      "playlists": [
+        "1"
+      ],
+      "groups": [],
+      "watchUrl": "https://vk.com/video-235612264_456239286",
+      "youtubeId": "NG8HUGAn6xc",
+      "vk": {
+        "oid": -235612264,
+        "id": 456239286,
+        "hash": "bcf5c6d0a1f9a98d06",
+        "url": "https://vk.com/video-235612264_456239286"
+      }
+    },
+    {
       "id": "456239278",
       "title": "Первый снег! ❄️ | Зимняя песенка для малышей | Лисёнок Рыжик — Песенки и мультики для детей",
       "durationSeconds": 184,
